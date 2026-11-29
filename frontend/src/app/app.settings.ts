@@ -8,5 +8,5 @@ const ES_LOCAL = typeof window === 'undefined' || ['localhost', '127.0.0.1'].inc
 export class AppSettings {
   public static API_ENDPOINT = ES_LOCAL
     ? 'http://localhost:8080/url'
-    : 'https://grupo-5-forja-api.onrender.com/url';
+    : 'https://grupo-5-forja-api-gffg.onrender.com/url';
 }
