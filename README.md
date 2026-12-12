@@ -13,7 +13,6 @@ cobros de clases libres, membresías y la tienda.
 
 **Cristhian Sebastian Arias Hernandez** – [GitHub](https://github.com/sebastianarhez-max)
 
-Proyecto académico del curso **Arquitectura de Aplicaciones Web** (UPC, 2026), presentado como trabajo grupal.
 Desarrollé el backend (Spring Boot, JWT, PostgreSQL), el frontend en Angular, el diseño de la base de datos
 y la colección de Postman.
 
