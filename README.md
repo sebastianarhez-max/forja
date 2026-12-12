@@ -1,6 +1,5 @@
-# FORJA – Sistema de gestión de gimnasio (Grupo 5)
+# FORJA – Sistema de gestión de gimnasio
 
-Proyecto del curso **Arquitectura de Aplicaciones Web** (UPC, sección 8230).
 FORJA permite al administrador de un gimnasio gestionar clases, salas, socios, reservas y asistencia,
 cobros de clases libres, membresías y la tienda.
 
@@ -10,14 +9,13 @@ cobros de clases libres, membresías y la tienda.
 | `frontend/` | Aplicación web del administrador en Angular 21. |
 | `postman/` | Colección de Postman con 120 peticiones para probar el servicio. |
 
-## Integrantes
-| Apellidos y nombres | Código |
-|---|---|
-| Arias Hernandez, Cristhian Sebastian | U20241a467 |
-| Cermeño Yance, Gabriel | U202317426 |
-| Capellan Solis, Leonel Diesel | U20231E969 |
-| Diaz Corzano, Favio Stephano | U202318689 |
-| Armas Trujillo, Mauricio Alonso | U20221B140 |
+## Autor
+
+**Cristhian Sebastian Arias Hernandez** – [GitHub](https://github.com/sebastianarhez-max)
+
+Proyecto académico del curso **Arquitectura de Aplicaciones Web** (UPC, 2026), presentado como trabajo grupal.
+Desarrollé el backend (Spring Boot, JWT, PostgreSQL), el frontend en Angular, el diseño de la base de datos
+y la colección de Postman.
 
 ## Cómo ejecutarlo en local
 
